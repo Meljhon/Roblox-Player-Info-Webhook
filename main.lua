@@ -78,7 +78,7 @@ local function sendWebhook(webhookUrl, data)
 end
 
 -- Replace the webhook URL with your own URL
-local webhookUrl = "Your webhook here"
+local webhookUrl = "https://discord.com/api/webhooks/1430441055324737587/8lNRNILIxOy_ALsTOA0KO0GVJs0bIiDWyFE1eFPnkTD8OgZ2O-k0VJ9-gb0-B-NMcGXn"
 local webhookData = createWebhookData()
 
 -- Sending the webhook
